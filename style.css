@@ -1,0 +1,98 @@
+
+
+*{ 
+    margin: 0 auto ;
+    padding: 0 ;
+    box-sizing: border-box;
+    list-style: none;
+}
+.container{
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0;
+}
+body{ 
+    background-color: #CD5D5D;
+}
+h1{
+    font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 64px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+}
+span{
+    color: #F8FD0D;
+}
+ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+h2{ 
+    font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 40px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+}
+a{ 
+    color: black;
+}
+.item{
+    width: 300px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.text{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 30px 24px;
+}
+.text>h3{
+    font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+}
+.text>p{
+    font-family: Inter;
+    font-weight: 400;
+font-style: Regular;
+font-size: 13px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+padding-bottom: 20px;
+}
+.wrapper{
+    padding-top:23px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 100px;
+
+}
+        
